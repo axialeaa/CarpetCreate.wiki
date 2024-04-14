@@ -6,9 +6,10 @@ These are <strong>Doormat</strong>'s exclusive rule categories which can be used
 ***
 
 ### Compat
-* Pairs up Create and Carpet's mechanics, making them work better together
+* Improves compatibility with Create and other mods (mostly Carpet).
 * Applied to:
   * expandedHopperCounters
+  * ploughLayerBlockDropFix
   * tickSyncedCreateAnimations
 ***
 
